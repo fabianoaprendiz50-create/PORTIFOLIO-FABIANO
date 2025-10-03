@@ -1,14 +1,36 @@
 
 
 Portfólio de Projetos - Fabiano Alves de Souza
-Este repositório reúne os principais projetos desenvolvidos por mim na área tributária, com foco em automação de processos, inteligência artificial e análise de dados.
-💼 Perfil Profissional:
-Sou Analista Tributário com experiência em automações fiscais utilizando Python, integração de sistemas, Apuração de ICMS em diversos estados e entrega de obrigaçoes acessorias
-🚀 Projetos em destaque:
+Este repositório apresenta soluções desenvolvidas para automação de processos fiscais, conciliações contábeis e aplicações de inteligência artificial no contexto tributário. Os projetos foram implementados com foco em eficiência operacional, redução de tempo e conformidade fiscal.
+👨‍💻 Tecnologias Utilizadas
 
-Automação ICMS Partilha DIFAL: geração de planilhas por UF em 1 minuto (antes levava 23h).
-Agente IA para Estorno de ICMS: cálculo inteligente com base em operações entre filiais.
-Confirmação de Operação NFe: automação com certificado digital A1.
-Conciliação PCOM x MSAF por CFOP: comparação automatizada com formatação visual.
-Dashboard de Tempo Economizado: visualização dos ganhos operacionais com automações.
+Python: automações com Pandas, manipulação de arquivos Excel, XML e integração com certificados digitais.
+GitHub: versionamento e documentação dos projetos.
+Excel: modelos de apuração e relatórios fiscais.
+Inteligencia Artificial: Manipulução eficiente de IA afim de obter melhor performace.
+
+🚀 Projetos em Destaque
+
+
+Automação ICMS Partilha DIFAL
+Geração automática de planilhas por UF com base em relatório de notas fiscais. Redução de tempo de 23 horas para 1 minuto.
+
+
+
+Agente IA Para apuração do ICMS com Beneficio Fiscal
+Cálculo inteligente de ICMS , a aplicação de aliquotas difenciadas a fim de calculo de icms beneficio
+
+
+
+Confirmação de Operação NFe
+Automação da manifestação de notas fiscais via certificado digital A1, com extração de chave XML.
+
+
+
+Conciliação PCOM x MSAF por CFOP
+Comparação automatizada entre sistemas internos, com identificação de divergências por CFOP.
+
+
+Extração de comprovantes de pagamento 
+Automaçâo que pega comprovantes de pagamento automaticamento, olhando um relatorio em excel e o comprovante geral de pagamento.
 
